@@ -21,7 +21,7 @@ node --test server.test.mjs
 ```text
 DRY_RUN=false
 REQUIRE_EMAIL=true
-ALLOWED_ORIGINS=https://irekgai111-lang.github.io
+ALLOWED_ORIGINS=https://anmarso.ru,https://www.anmarso.ru
 DATA_DIR=/закрытая/папка/anmarso
 MAIL_HOST=smtp.mail.ru
 MAIL_PORT=465

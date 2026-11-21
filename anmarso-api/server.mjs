@@ -17,7 +17,7 @@ export function loadConfig(env = process.env) {
     dryRun: env.DRY_RUN !== 'false',
     requireEmail: env.REQUIRE_EMAIL !== 'false',
     allowedOrigins: new Set(
-      (env.ALLOWED_ORIGINS || 'https://irekgai111-lang.github.io')
+      (env.ALLOWED_ORIGINS || 'https://anmarso.ru,https://www.anmarso.ru')
         .split(',').map(value => value.trim()).filter(Boolean)
     ),
     mail: {
