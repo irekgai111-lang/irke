@@ -2,17 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://anmarso.ru/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
-  <url><loc>https://anmarso.ru/gruntovka-gf-021/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://anmarso.ru/emal-pf-115/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://anmarso.ru/grunt-emal-3-v-1/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://anmarso.ru/grunt-emal-hv-0278/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://anmarso.ru/emal-hv-785/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://anmarso.ru/gruntovka-gf-021/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://anmarso.ru/emal-pf-115/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://anmarso.ru/grunt-emal-3-v-1/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://anmarso.ru/grunt-emal-hv-0278/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://anmarso.ru/emal-hv-785/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://anmarso.ru/podbor-sistemy-pokrytiya/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://anmarso.ru/promyshlennye-pokrytiya/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://anmarso.ru/antikorrozionnye-pokrytiya/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://anmarso.ru/ognezashchitnye-pokrytiya/</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://anmarso.ru/en/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://anmarso.ru/en/gf-021-primer/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://anmarso.ru/en/pf-115-enamel/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://anmarso.ru/en/3-in-1-rust-primer-enamel/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://anmarso.ru/en/khv-0278-primer-enamel/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://anmarso.ru/en/khv-785-enamel/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
